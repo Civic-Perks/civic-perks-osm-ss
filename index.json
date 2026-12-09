@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SS",
+  "name": "SS"
+ },
+ "at": "2026-12-09T18:21:40Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 10389,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10389,
+   "bytes": 701550,
+   "south": 2.5258,
+   "north": 12.3029
+  }
+ ],
+ "bytes": 701550,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 2239,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2239,
+    "bytes": 144827,
+    "south": 3.4883,
+    "north": 12.2376
+   }
+  ],
+  "bytes": 144827
+ },
+ "repository": "civic-perks-osm-ss",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
