@@ -4,40 +4,49 @@
   "iso": "SS",
   "name": "South Sudan"
  },
- "at": "2026-12-09T18:21:40Z",
+ "at": "2026-12-23T11:12:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 10389,
+ "count": 10466,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 10389,
-   "bytes": 701550,
+   "count": 10466,
+   "bytes": 705801,
    "south": 2.5258,
    "north": 12.3029
   }
  ],
- "bytes": 701550,
+ "bytes": 705801,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 2239,
+  "count": 2295,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 2239,
-    "bytes": 144827,
+    "count": 2295,
+    "bytes": 148510,
     "south": 3.4883,
     "north": 12.2376
    }
   ],
-  "bytes": 144827
+  "bytes": 148510
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:12:56Z",
+  "count": 1098,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-ss",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 3547
+ "cells": 3599
 }

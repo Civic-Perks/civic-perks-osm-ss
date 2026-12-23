@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "SS",
+  "name": "South Sudan"
+ },
+ "at": "2026-12-23T11:12:56Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1098,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1098,
+   "bytes": 79425,
+   "south": 3.5447,
+   "north": 10.4359
+  }
+ ],
+ "bytes": 79425,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

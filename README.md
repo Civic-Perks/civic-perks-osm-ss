@@ -4,8 +4,9 @@ The named places and the cities of **South Sudan** (SS), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 10,389 places in 1 part(s) of this repository
-- 2,239 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 10,466 places in 1 part(s) of this repository
+- 2,295 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 1,098 transport stops and 0 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **23 cities**, **189 towns** and 2,027 smaller settlements, 2,239 rows in all:
+The cities and towns this repository names — **22 cities**, **185 towns** and 2,088 smaller settlements, 2,295 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -26,11 +27,11 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Dik Mareeng | city | 6.9882 | 32.5159 |
 | Juba | city | 4.8459 | 31.5959 |
 | Kuajok | city | 8.3024 | 27.9789 |
-| Kuanylualthɔ̱än | city | 8.6154 | 33.0605 |
+| Kuanylualthɔ̱än | city | 8.6147 | 33.0581 |
 | köbɛ | city | 7.7929 | 33.0029 |
 | Lɛ̈r | city | 8.3041 | 30.1411 |
 | Malakal | city | 9.5389 | 31.6584 |
-| Mayom | city | 9.2255 | 29.1651 |
+| Mayom | city | 9.2257 | 29.1662 |
 | Nimule | city | 3.5969 | 32.0601 |
 | Pibor | city | 6.8011 | 33.1297 |
 | Renk | city | 11.7519 | 32.8088 |
@@ -41,26 +42,21 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Yambio | city | 4.5681 | 28.3977 |
 | Yei | city | 4.0942 | 30.6757 |
 | Yi̱o̱d | city | 8.1236 | 31.4098 |
-| Yuai | city | 7.9071 | 31.8880 |
 | Abiemnhom | town | 9.3957 | 28.8210 |
 | Abukadara | town | 11.8320 | 32.7979 |
-| Adiang | town | 9.2915 | 31.4088 |
 | Adong | town | 9.2463 | 32.1537 |
 | Aduel | town | 6.6269 | 29.8976 |
-| Agangrial | town | 6.8512 | 29.2242 |
 | Akak | town | 9.0681 | 28.1158 |
 | Akuem | town | 8.9533 | 27.5065 |
 | Al Fifi | town | 10.0374 | 25.0241 |
 | Alek | town | 8.6701 | 28.1489 |
 | Aneet/Agok Anyiel Kuac Boma Turalei Payam - Twic County | town | 9.3494 | 28.5805 |
-| Anyidi | town | 6.1792 | 31.8120 |
 | Ariath | town | 9.1038 | 27.2294 |
 | Aroyo | town | 8.6685 | 26.8536 |
 | Atar | town | 9.3375 | 31.4079 |
 | Bagari | town | 7.5739 | 27.8902 |
 | Baliet | town | 9.2972 | 32.0662 |
 | Ban Jallo | town | 10.1217 | 32.8770 |
-| Barriak | town | 8.5407 | 31.9428 |
 | Bauw | town | 8.8414 | 29.7280 |
 | Bazi | town | 3.5993 | 30.8076 |
 | Bereka | town | 4.4011 | 31.0409 |
@@ -78,6 +74,7 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Chorokol | town | 4.2276 | 33.1910 |
 | Cueibet | town | 7.0147 | 29.2470 |
 | Cuhudum | town | 4.2331 | 33.4945 |
+| Dhor-Nhom | town | 7.4144 | 30.4646 |
 | dhuɔrɛdiŋ | town | 8.6028 | 32.9999 |
 | Diŋkar | town | 8.7853 | 33.0406 |
 | Dok | town | 8.1909 | 30.3061 |
@@ -88,8 +85,8 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | El Aburu | town | 9.8505 | 24.8864 |
 | El Seriha | town | 11.9457 | 32.1063 |
 | Ezo | town | 5.0857 | 27.4667 |
-| Gadiang | town | 7.1428 | 31.7050 |
 | Galthok | town | 5.8808 | 31.5731 |
+| Ganyiel | town | 7.4035 | 30.4732 |
 | Geigar | town | 11.9933 | 32.7614 |
 | Girbanat | town | 12.0400 | 33.0324 |
 | Gogrial | town | 8.5344 | 28.0985 |
@@ -137,6 +134,7 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Magwi | town | 4.1279 | 32.2996 |
 | Maiwut | town | 8.6107 | 33.9239 |
 | Malek Alel | town | 8.5944 | 27.5963 |
+| Malualkon | town | 9.0186 | 27.6256 |
 | Mandɛ̈ŋ | town | 8.5329 | 33.1194 |
 | Mankien | town | 9.0524 | 29.0942 |
 | Mapel | town | 7.2924 | 28.4405 |
@@ -166,7 +164,6 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Ngauro | town | 4.4545 | 33.6846 |
 | Nhialdiu | town | 9.0230 | 29.6762 |
 | Nimni | town | 9.3066 | 30.0297 |
-| Nyal | town | 7.7250 | 30.2421 |
 | Nyal | town | 7.7287 | 30.2467 |
 | Nyamlell | town | 9.1276 | 26.9899 |
 | Nyang | town | 6.7103 | 30.6025 |
@@ -182,14 +179,13 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Panipandiar | town | 6.0238 | 31.6250 |
 | Pariak | town | 5.9717 | 31.6611 |
 | Pariang | town | 9.9190 | 29.9817 |
+| Pieri | town | 8.0418 | 32.0298 |
 | Piobokoi | town | 4.0816 | 33.7585 |
 | Pochalla | town | 7.1836 | 34.0956 |
 | Poktap | town | 7.4567 | 31.4117 |
-| Pulchol | town | 8.1298 | 31.9537 |
 | Pulturuk | town | 8.5937 | 31.9498 |
 | Radoum | town | 9.8253 | 24.8469 |
 | Raja | town | 8.4695 | 25.6794 |
-| Riang | town | 8.4983 | 31.8864 |
 | Riang Aketh | town | 8.8566 | 27.5614 |
 | Rier Market | town | 8.7839 | 30.0999 |
 | Riwoto | town | 4.8803 | 33.5079 |
@@ -197,7 +193,6 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Ruath-Nyibol | town | 9.0334 | 28.9349 |
 | Rubkona Market | town | 9.2894 | 29.7895 |
 | Rupkuai | town | 8.3902 | 30.0804 |
-| Shambe | town | 7.1055 | 30.7730 |
 | Songo | town | 9.8026 | 24.3488 |
 | Tali | town | 5.9002 | 30.7745 |
 | Tambura | town | 5.6096 | 27.4684 |
@@ -213,17 +208,18 @@ The cities and towns this repository names — **23 cities**, **189 towns** and 
 | Ulaŋ | town | 8.6560 | 32.7186 |
 | Wadakona | town | 11.6112 | 32.7238 |
 | Walgak | town | 8.1595 | 32.2398 |
-| Wanyjok | town | 9.0129 | 27.5717 |
+| Wanyjok | town | 9.0130 | 27.5719 |
+| Warawar | town | 9.1437 | 27.6129 |
 | Warrap | town | 8.0900 | 28.6365 |
 | Wau | town | 9.6610 | 31.7450 |
 | Waŋkɛy | town | 9.0882 | 29.4528 |
-| Weenyal | town | 8.2969 | 31.9688 |
 | Werngueny | town | 6.3401 | 31.6560 |
 | Wernyol | town | 7.3324 | 31.4135 |
 | Wonduruba | town | 4.5488 | 31.0016 |
 | Wulu | town | 6.5115 | 29.6278 |
 | Yida | town | 10.1027 | 30.0929 |
 | Yirol | town | 6.5566 | 30.5022 |
+| Yuai | town | 7.9071 | 31.8880 |
 | أبيي | town | 9.5964 | 28.4403 |
 | أم حجار | town | 9.4940 | 24.5210 |
 | الروتروتايا | town | 9.8280 | 24.5590 |
